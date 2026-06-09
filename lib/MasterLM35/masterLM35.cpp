@@ -15,7 +15,7 @@ float masterLM35::bacaCelcius() {
   float tegangan = (dataADC / 1024.0) * _vref;
   float suhuC = tegangan * 100.0;
   
-  return suhuC - 7.0;
+  return suhuC;
 }
 
 float masterLM35::bacaFahrenheit() {
